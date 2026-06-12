@@ -1,0 +1,166 @@
+2026-06-12 18:24:45,781 [INFO] nlp_engine: Downloading NLTK package: punkt
+2026-06-12 18:25:02,676 [INFO] nlp_engine: Downloading NLTK package: stopwords
+2026-06-12 18:25:03,587 [INFO] nlp_engine: Downloading NLTK package: wordnet
+2026-06-12 18:25:14,342 [INFO] nlp_engine: Downloading NLTK package: omw-1.4
+2026-06-12 18:25:32,969 [INFO] nlp_engine: Downloading spaCy model 'en_core_web_sm'...
+2026-06-12 18:26:19,183 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:26:21,594 [INFO] db_manager: Saved job requirements. ID: 1
+2026-06-12 18:27:38,274 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:27:38,379 [INFO] sample_generator: Generated sample PDF resume at D:\National Textile University\Rhombix Technologies\Automated Resume Screener\data\sample_resumes\John_Doe_Resume.pdf
+2026-06-12 18:27:38,492 [INFO] sample_generator: Generated sample DOCX resume at D:\National Textile University\Rhombix Technologies\Automated Resume Screener\data\sample_resumes\Jane_Smith_Resume.docx
+2026-06-12 18:27:38,505 [INFO] sample_generator: Generated sample PDF resume at D:\National Textile University\Rhombix Technologies\Automated Resume Screener\data\sample_resumes\Bob_Johnson_Resume.pdf
+2026-06-12 18:27:38,608 [INFO] sample_generator: Generated sample DOCX resume at D:\National Textile University\Rhombix Technologies\Automated Resume Screener\data\sample_resumes\Alice_Brown_Resume.docx
+2026-06-12 18:27:38,614 [INFO] sample_generator: Generated sample PDF resume at D:\National Textile University\Rhombix Technologies\Automated Resume Screener\data\sample_resumes\Charlie_Green_Resume.pdf
+2026-06-12 18:27:38,738 [INFO] resume_parser: Successfully extracted 556 characters from John_Doe_Resume.pdf
+2026-06-12 18:27:38,961 [INFO] db_manager: Saved candidate data for ID: 1
+2026-06-12 18:27:38,971 [ERROR] matching_engine: Error computing cosine similarity: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\Hello! Mr_ Azeem/nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-06-12 18:27:38,973 [WARNING] ml_pipeline: No pre-trained model found. Initializing a default training session.
+2026-06-12 18:27:38,973 [INFO] ml_pipeline: Insufficient actual database records. Training ML model using synthetic candidate database.
+2026-06-12 18:27:39,620 [INFO] ml_pipeline: Model saved to D:\National Textile University\Rhombix Technologies\Automated Resume Screener\models\random_forest_model.pkl. Accuracy: 0.8000
+2026-06-12 18:27:39,740 [INFO] db_manager: Saved screening result. ID: 1
+2026-06-12 18:27:39,791 [INFO] resume_parser: Successfully extracted 590 characters from Jane_Smith_Resume.docx
+2026-06-12 18:27:39,950 [INFO] db_manager: Saved candidate data for ID: 2
+2026-06-12 18:27:39,954 [ERROR] matching_engine: Error computing cosine similarity: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\Hello! Mr_ Azeem/nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-06-12 18:27:40,007 [INFO] db_manager: Saved screening result. ID: 2
+2026-06-12 18:27:40,067 [INFO] resume_parser: Successfully extracted 509 characters from Bob_Johnson_Resume.pdf
+2026-06-12 18:27:40,230 [INFO] db_manager: Saved candidate data for ID: 3
+2026-06-12 18:27:40,236 [ERROR] matching_engine: Error computing cosine similarity: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\Hello! Mr_ Azeem/nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-06-12 18:27:40,322 [INFO] db_manager: Saved screening result. ID: 3
+2026-06-12 18:27:40,374 [INFO] resume_parser: Successfully extracted 553 characters from Alice_Brown_Resume.docx
+2026-06-12 18:27:40,525 [INFO] db_manager: Saved candidate data for ID: 4
+2026-06-12 18:27:40,530 [ERROR] matching_engine: Error computing cosine similarity: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\Hello! Mr_ Azeem/nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-06-12 18:27:40,587 [INFO] db_manager: Saved screening result. ID: 4
+2026-06-12 18:27:40,662 [INFO] resume_parser: Successfully extracted 623 characters from Charlie_Green_Resume.pdf
+2026-06-12 18:27:40,850 [INFO] db_manager: Saved candidate data for ID: 5
+2026-06-12 18:27:40,854 [ERROR] matching_engine: Error computing cosine similarity: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\Hello! Mr_ Azeem/nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\Hello! Mr_ Azeem\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-06-12 18:27:40,913 [INFO] db_manager: Saved screening result. ID: 5
+2026-06-12 18:27:41,125 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:27:41,356 [INFO] report_generator: Excel report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.xlsx
+2026-06-12 18:27:41,400 [INFO] report_generator: CSV report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.csv
+2026-06-12 18:27:41,437 [INFO] report_generator: PDF report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\shortlisted_candidates_report.pdf
+2026-06-12 18:28:12,820 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:12,892 [INFO] db_manager: Updated candidate ID 1 status to 'Shortlisted' for job ID 1.
+2026-06-12 18:28:13,133 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:13,260 [INFO] report_generator: Excel report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.xlsx
+2026-06-12 18:28:13,298 [INFO] report_generator: CSV report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.csv
+2026-06-12 18:28:13,315 [INFO] report_generator: PDF report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\shortlisted_candidates_report.pdf
+2026-06-12 18:28:29,440 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:29,563 [INFO] report_generator: Excel report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.xlsx
+2026-06-12 18:28:29,601 [INFO] report_generator: CSV report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.csv
+2026-06-12 18:28:29,623 [INFO] report_generator: PDF report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\shortlisted_candidates_report.pdf
+2026-06-12 18:28:36,927 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:42,343 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:49,814 [INFO] db_manager: Database initialized successfully.
+2026-06-12 18:28:49,946 [INFO] report_generator: Excel report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.xlsx
+2026-06-12 18:28:49,975 [INFO] report_generator: CSV report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\candidate_report.csv
+2026-06-12 18:28:49,994 [INFO] report_generator: PDF report saved at: D:\National Textile University\Rhombix Technologies\Automated Resume Screener\reports\shortlisted_candidates_report.pdf

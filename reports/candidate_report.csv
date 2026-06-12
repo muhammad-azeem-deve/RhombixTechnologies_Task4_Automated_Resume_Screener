@@ -1,0 +1,6 @@
+Name,Email,Phone,Location,Skills,Years of Exp,Highest Degree,Match Score,ML Prediction,Status
+Austin,johndoe@example.com,512-555-0199,"Austin, TX","Python, Sql, Django, Html, Css, Docker, Aws, Git",5.0,BS,96.7,Suitable,Shortlisted
+Jane Smith,janesmith@example.com,415-555-0188,San Francisco,"Python, Machine Learning, Data Science, Tensorflow, Pytorch, Scikit-Learn, Pandas, Numpy",3.0,MS,56.7,Not Suitable,Rejected
+Alice Brown,alicebrown@example.com,206-555-0166,Seattle,"Aws, Git, Power Bi, Tableau",8.0,MBA,56.7,Not Suitable,Rejected
+Charlie Green,charliegreen@example.com,212-555-0155,New York,"Java, Docker, Kubernetes, Aws, Azure, Go, Rust",12.0,PHD,46.7,Not Suitable,Rejected
+Bob Johnson,bobjohnson@example.com,617-555-0177,Boston,"Java, React, Javascript, Html, Css, Git",1.0,BS,40.8,Suitable,Rejected
